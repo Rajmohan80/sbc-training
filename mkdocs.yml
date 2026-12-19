@@ -1,0 +1,106 @@
+site_name: SBC Training
+site_description: Hands-on SBC training for voice and network engineers - Ribbon Edge, Ribbon Core, PSX and AudioCodes.
+site_url: https://rajmohan80.github.io/sbc-training/
+repo_url: https://github.com/Rajmohan80/sbc-training
+repo_name: sbc-training
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+  - callouts
+
+nav:
+  - Home: index.md
+  - Foundations:
+      - foundations/index.md
+      - SIP and RTP primer: foundations/sip-rtp-primer.md
+      - SBC concepts: foundations/sbc-concepts.md
+      - Glossary: foundations/glossary.md
+  - Ribbon Edge (SBC 1000/2000):
+      - ribbon-edge/index.md
+      - Stage 1 - Edge with PSTN:
+          - 00 Welcome and lab guide: ribbon-edge/00-welcome.md
+          - 01 Ribbon portfolio and roles: ribbon-edge/01-portfolio.md
+          - 02 Hardware and ports: ribbon-edge/02-hardware-ports.md
+          - 03 Management and initial setup: ribbon-edge/03-mgmt-initial-setup.md
+          - 04 IP schema, FQDN, DNS, certificates: ribbon-edge/04-ip-fqdn-dns.md
+          - 05 Configuration model: ribbon-edge/05-config-model.md
+          - 06 Codec, media and policy: ribbon-edge/06-codec-media-policy.md
+          - 07 PSTN trunk setup: ribbon-edge/07-pstn-trunk.md
+      - Stage 2 - Edge to Core to Teams:
+          - 08 Design, Edge and Core: ribbon-edge/08-design-edge-core.md
+          - 09 Edge to Core trunk: ribbon-edge/09-edge-to-core.md
+          - 10 Teams via Core SBC: ribbon-edge/10-teams-via-core.md
+      - Stage 3 - Edge with PSTN and Teams:
+          - 11 Teams direct from Edge: ribbon-edge/11-teams-direct.md
+      - All stages:
+          - 12 SIP manipulation: ribbon-edge/12-sip-manipulation.md
+          - 13 Resilience: ribbon-edge/13-resilience.md
+          - 14 Security hardening: ribbon-edge/14-security.md
+          - 15 REST API and CLI: ribbon-edge/15-cli-rest.md
+          - 16 Operations runbook: ribbon-edge/16-operations.md
+          - 17 Troubleshooting and logs: ribbon-edge/17-troubleshooting.md
+          - 18 Capstone: ribbon-edge/18-capstone.md
+          - 19 Example configuration (text listing): ribbon-edge/19-example-config.md
+  - Ribbon Core SBC (Stage 4): ribbon-core/index.md
+  - Ribbon PSX (Stage 4): ribbon-psx/index.md
+  - AudioCodes: audiocodes/index.md
+  - Labs: labs/index.md
+  - Cheat Sheets:
+      - cheatsheets/index.md
+      - Vendor object names: cheatsheets/vendor-object-names.md
+      - SIP response codes: cheatsheets/sip-response-codes.md
+  - Slides: slides/index.md
